@@ -21,5 +21,10 @@ Parallel Computing -- multiple threads are computed at the same time
 Concurrency -- the order doesn't matter, but it doesn't mean they are running at the same time.
 
 
+## Speedup vs. Efficiency
 Speed up -- the time it takes to run on 1 processor vs multiple processors
+
+vs.
+
+Efficiency -- 
 
