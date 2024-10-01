@@ -14,6 +14,8 @@ How I believe it works, is it starts at the root and picks a branch to follow. A
 
 A stack may be used to keep track of the nodes visited.
 
+
+### Example of DFS in a graph:
 https://visualgo.net/en/dfsbfs <br>
 ![image](https://github.com/user-attachments/assets/32fc0821-0cf1-444a-a9b9-4f17e3eda099) <br>
 first we start at node 0 and try the edge that leads to 1. From 1 we try the edge that leads to 2. From 2 we try the edge that leads back to 1. We discover that 1 has already been visited, so next we try the edge that leads to 3.
