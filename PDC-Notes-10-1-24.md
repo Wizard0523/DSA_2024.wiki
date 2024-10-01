@@ -22,6 +22,8 @@ Concurrency -- the order doesn't matter, but it doesn't mean they are running at
 
 
 ## Speedup vs. Efficiency
+https://www.learnpdc.org/PDCBeginners/0-introduction/3.performance.html
+
 Speed up -- the time it takes to run on 1 processor vs multiple processors
 
 vs.
