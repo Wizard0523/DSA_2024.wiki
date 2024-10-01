@@ -1,3 +1,4 @@
+# DFS
 I have found two contrasting ideas what DFS means:
 
 
@@ -19,4 +20,13 @@ https://www.geeksforgeeks.org/depth-first-search-or-dfs-for-a-graph/
 
 In contrast to what I thought above, this resource shows that each node adjacent to the root is visited first, then nodes adjacent to those nodes are visited next.
 ![image](https://github.com/user-attachments/assets/b0b14347-e5aa-4869-91a2-6196e207fe23) <br>
+
+
+***
+# Practice Problem
+in Java, I need to make a Node class with a generic type (T)
+
+### Generics:
+https://www.geeksforgeeks.org/generic-class-in-java/ <br>
+
 
