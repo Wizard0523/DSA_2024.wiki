@@ -1,3 +1,8 @@
+I have found two contrasting ideas what DFS means:
+
+
+***
+
 https://en.wikipedia.org/wiki/Depth-first_search <br>
 An algorithm for traversing a tree or graph. 
 
@@ -6,6 +11,9 @@ Starts at the root node. If it is a graph, then the root node is selected arbitr
 How I believe it works, is it starts at the root and picks a branch to follow. At each intersection it continues following one branch to its deepest node, at which point it back tracks to the last intersection, and repeats this pattern.
 
 A stack may be used to keep track of the nodes visited.
+
+
+***
 
 https://www.geeksforgeeks.org/depth-first-search-or-dfs-for-a-graph/
 
