@@ -14,3 +14,12 @@ Am Dahl's Law --
 
 Lab Notebooks -- in the moment what works, what doesn't work? Used to help write up lab reports.
 
+## Parallel Computing vs. Concurrency
+
+Parallel Computing -- multiple threads are computed at the same time
+
+Concurrency -- the order doesn't matter, but it doesn't mean they are running at the same time.
+
+
+Speed up -- the time it takes to run on 1 processor vs multiple processors
+
