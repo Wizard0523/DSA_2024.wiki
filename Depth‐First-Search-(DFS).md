@@ -3,8 +3,6 @@ I have found two contrasting ideas what DFS means:
 
 
 ***
-Resources provided in class:
-
 https://en.wikipedia.org/wiki/Depth-first_search <br>
 An algorithm for traversing a tree or graph. 
 
