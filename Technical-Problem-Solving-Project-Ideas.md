@@ -1,4 +1,9 @@
-Implement **path finding** for npcs?
+Implement **path finding** for npcs? <br>
+https://www.youtube.com/watch?v=NTTTjQDfmyA <br>
+I could use the A* algorithm to program a junkyard dog to navigate around a junkyard maze. <br>
+Also when it sees the players it chases them, until it loses line of sight.
+
+
 
 and/or
 
