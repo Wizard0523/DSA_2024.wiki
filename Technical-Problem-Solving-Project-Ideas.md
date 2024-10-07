@@ -1,10 +1,14 @@
+### Project Requirements:
+* database with 10,000 entries
+* 2 data structures
+* 2 algorithms
+
 ### Implement **path finding** for npcs? <br>
 https://www.youtube.com/watch?v=NTTTjQDfmyA <br>
 I could use the A* algorithm to program a junkyard dog to navigate around a junkyard maze. <br>
 Also when it sees the players it chases them, until it loses line of sight.<br>
 
 ![6sf5em2xlm_29c23obyhm_anim0783](https://github.com/user-attachments/assets/c518286d-4652-418f-b9ac-63e91d56d605)
-
 
 
 and/or
