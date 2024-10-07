@@ -37,7 +37,7 @@ In this picture they create an array that holds pointers to strings. This way po
 ![image](https://github.com/user-attachments/assets/a8321c4b-b653-4870-bca6-3598aa18c0f4) <br>
 This doesn't answer the question above, about appending to a string, but it is interesting to know. <br>
 
-How do I avoid both of the pointers pointing to the same element? Comparing the de referenced values won't help because they might have different addresses, but the same value, so I think I need to compare the addresses. 
+How do I avoid both of the pointers pointing to the same element? Comparing the de referenced values won't help because they might have different addresses but the same value, so I think I need to compare the addresses. 
 
 notes: <br>
 * to increment a pointer you can use ++ so for example: *string pointer = &example. ptr++ will increment the address using sizeof(string)? 
