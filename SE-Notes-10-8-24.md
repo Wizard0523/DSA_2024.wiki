@@ -16,4 +16,27 @@ Accessibility/disability types:
 * cognitive
 * neurological
 
+### Terms:
+* A11y -- accessibility is often abbreviated as a11y
+* Keyboard only (KO)
+* screen reader (SR)
+* VPAT: a Voluntary product accessibility template -- a document explaining how a software is accessible and if it meets accessibility standards
+
+### Things to check:
+* Headings
+* alt text
+* table structure (and headers)
+* color contrast/color only
+* links- descriptive text, underlined
+* text as image
+* zoom in 400%
+* mobile down to 320px
+* skip to content
+* focus indication
+* logical focus order
+* return of focus after action
+* form labels
+* form validation
+* SR user navigation
+* SR user content/experience
 
