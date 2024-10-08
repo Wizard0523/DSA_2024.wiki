@@ -40,3 +40,5 @@ Accessibility/disability types:
 * SR user navigation
 * SR user content/experience
 
+### Color:
+Contrast is important, but don't only use color to communicate
