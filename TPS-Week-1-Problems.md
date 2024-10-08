@@ -43,3 +43,6 @@ notes: <br>
 * to increment a pointer you can use ++ so for example: *string pointer = &example. ptr++ will increment the address using sizeof(string)? 
 
 
+
+
+
