@@ -18,7 +18,7 @@ Accessibility/disability types:
 
 ### Terms:
 * A11y -- accessibility is often abbreviated as a11y
-* Keyboard only (KO)
+* Keyboard only (KO) -- all pages should be KO navigable
 * screen reader (SR)
 * VPAT: a Voluntary product accessibility template -- a document explaining how a software is accessible and if it meets accessibility standards
 
@@ -42,3 +42,5 @@ Accessibility/disability types:
 
 ### Color:
 Contrast is important, but don't only use color to communicate
+
+
