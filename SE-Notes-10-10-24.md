@@ -7,5 +7,5 @@ Alt text?
 
 there are screen reader only headers
 
-Use AIW (chrome extension?) to flag issues with accessibility
+Use AIW (chrome extension?) to flag issues with accessibility,
 or AX
